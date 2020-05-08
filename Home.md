@@ -10,4 +10,4 @@ Initial Project Authors: Brian Fotheringham, Steven Kast, Gauthier Knox Kelly, T
 # Table of Contents
 * ## [Getting Started](https://github.com/StevKast/Congressional-District-Mapping-SPA/wiki/Getting-Started)
 * ## [Technologies](https://github.com/StevKast/Congressional-District-Mapping-SPA/wiki/Technologies)
-* ## [Deployment](https://github.com/StevKast/Congressional-District-Mapping-SPA/wiki/Technologies)
+* ## [Deployment](https://github.com/StevKast/Congressional-District-Mapping-SPA/wiki/Deployment)
