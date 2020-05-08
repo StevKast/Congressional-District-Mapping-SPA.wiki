@@ -8,5 +8,6 @@ Our project revolves around congressional districts and creating them in a fair 
 Initial Project Authors: Brian Fotheringham, Steven Kast, Gauthier Knox Kelly, Tim Romer
 
 # Table of Contents
-## [Getting Started](https://github.com/StevKast/Congressional-District-Mapping-SPA/wiki/Getting-Started)
-## [Technologies](https://github.com/StevKast/Congressional-District-Mapping-SPA/wiki/Technologies)
+* ## [Getting Started](https://github.com/StevKast/Congressional-District-Mapping-SPA/wiki/Getting-Started)
+* ## [Technologies](https://github.com/StevKast/Congressional-District-Mapping-SPA/wiki/Technologies)
+* ## [Deployment](https://github.com/StevKast/Congressional-District-Mapping-SPA/wiki/Technologies)
