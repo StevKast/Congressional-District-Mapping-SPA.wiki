@@ -8,4 +8,7 @@ Inside of where you cloned the repository you can start a local PHP server to se
 
 In your browser of choice go to [localhost:8080](localhost:8080) and after any changes you make you can refresh the page to see the results.
 
+# Website Components
+Most of the website is basic HTML with Bootstrap styling. The index.html page has the actual map component that displays the data. MappingScript.js contains all the code for loading the district data and assigning colors.
+
 
